@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Landing Page</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">Thakur College</div>
+<nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#courses">Courses</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#placements">Placements</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h2>Build Your Future With Us</h2>
+        <p>Top-quality education with modern facilities</p>
+<button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Apply Now</button>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Us</h2>
+    <p>We provide industry-ready education and excellent campus life.</p>
+</section>
+
+<section id="facilities" class="facilities">
+    <h2>Our Facilities</h2>
+    <div class="facility-container">
+        <div class="facility-card">
+            <h3>� Laboratory</h3>
+            <p>State-of-the-art computer and science labs</p>
+        </div>
+        <div class="facility-card">
+            <h3>📚 Library</h3>
+            <p>Well-stocked library with 50,000+ books</p>
+        </div>
+        <div class="facility-card">
+            <h3>🏃 Sports</h3>
+            <p>Sports ground and indoor game facilities</p>
+        </div>
+        
+</section>
+
+<section id="courses" class="courses">
+    <h2>Our Courses</h2>
+
+<div class="course-container">
+        <div class="card">
+            <h3>BVOC</h3>
+            <p>Duration: 3 Years</p>
+            <p>Fee: ₹1,30000/yr</p>
+        </div>
+        <div class="card">
+            <h3>BCA</h3>
+            <p>Duration: 3 Years</p>
+            <p>Fee: ₹60,000/yr</p>
+        </div>
+        <div class="card">
+            <h3>BTECH</h3>
+            <p>Duration: 4 Years</p>
+            <p>Fee: ₹1,00,000/yr</p>
+        </div>
+        <div class="card">
+            <h3>MCA</h3>
+            <p>Duration: 2 Years</p>
+            <p>Fee: ₹70,000/yr</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery" class="gallery">
+    <h2>Campus Gallery</h2>
+    <p class="section-subtitle">Explore our beautiful campus and facilities</p>
+    <div class="gallery-container">
+        <div class="gallery-item">
+            <img src="images/College.jpg" alt="Campus Building">
+            <div class="gallery-overlay">Main Campus</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/Lab.jpg" alt="Computer Lab">
+            <div class="gallery-overlay">
+                <span class="lab-icon">💻</span> Computer Lab
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/Librarry.jpg" alt="Library">
+            <div class="gallery-overlay">Library</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/Sports ground.jpg" alt="Sports Ground">
+            <div class="gallery-overlay">Sports Ground</div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="images/Auditorium.jpg" alt=" auditorium">
+            <div class="gallery-overlay">Auditorium</div>
+        </div>
+    </div>
+</section>
+
+<section id="placements" class="placements">
+    <h2>Placements</h2>
+    <p class="section-subtitle">Our students are placed at top companies</p>
+    <div class="stats-container">
+        <div class="stat-card">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Students Placed</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">100+</div>
+            <div class="stat-label">Company Visits</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">₹10L</div>
+            <div class="stat-label">Highest Package</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">₹4L</div>
+            <div class="stat-label">Average Package</div>
+        </div>
+    </div>
+    <div class="companies">
+        <h3>Top Recruiting Companies</h3>
+        <div class="company-logos">
+            <div class="company-logo">Google</div>
+            <div class="company-logo">Microsoft</div>
+            <div class="company-logo">Amazon</div>
+            <div class="company-logo">TCS</div>
+            <div class="company-logo">Infosys</div>
+            <div class="company-logo">Wipro</div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Admission Form</h2>
+    <form class="admission-form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <select required>
+            <option value="">Select Course</option>
+            <option value="bvoc">BVOC (3 Years)</option>
+            <option value="bca">BCA (3 Years)</option>
+            <option value="btech">BTech (4 Years)</option>
+            <option value="mca">MCA (2 Years)</option>
+        </select>
+        <input type="number" placeholder="12th Percentage" min="0" max="100" required>
+        <button type="submit">Submit Application</button>
+    </form>
+    <div class="contact-info">
+        <p>Email: info@college.com</p>
+        <p>Phone: +91 9876543210</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 College</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
